@@ -1,0 +1,11 @@
+{
+  "device_id": "wv-001",
+  "timestamp_ms": 123456789,
+  "heart_rate_bpm": 76.0,
+  "ir_raw": 85000,
+  "object_temp_c": 33.2,
+  "signal_quality": "GOOD",
+  "alert": false,
+  "alert_reason": "",
+  "source": "live"
+}
